@@ -1,0 +1,15 @@
+{
+  "currency": "eur",
+  "plans": {
+    "student": {
+      "name": "Étudiant",
+      "description": "Crédit IA mensuel pour suivre son semestre : cours rédigés, fiches de révision, fusions.",
+      "prices": { "monthly": 599, "yearly": 5900 }
+    },
+    "pro": {
+      "name": "Illimité",
+      "description": "Crédit IA pour un usage intensif (prépa, partiels), avec plafond d'usage raisonnable.",
+      "prices": { "monthly": 1299, "yearly": 12900 }
+    }
+  }
+}
